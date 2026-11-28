@@ -26,12 +26,12 @@ With an academic background in Systems, Networks and Telecommunications, I'm pas
 
 I'm particularly interested in exploring how **Artificial Intelligence** and **Data Science** can contribute to building smarter and more secure digital solutions.
 
-- 🎓 Master's student in Software Engineering &amp; Data Science
-- 🤖 Exploring Artificial Intelligence and Machine Learning
-- 📊 Interested in Data Science and intelligent systems
-- 🔐 Passionate about Cybersecurity and Red Team
-- 🎯 Long-term goal: AI applied to Cybersecurity
-- 🌍 Based in Dakar, Senegal
+- Master's student in Software Engineering &amp; Data Science
+- Exploring Artificial Intelligence and Machine Learning
+- Interested in Data Science and intelligent systems
+- Passionate about Cybersecurity and Red Team
+- Long-term goal: AI applied to Cybersecurity
+- Based in Dakar, Senegal
 
 ---
 
