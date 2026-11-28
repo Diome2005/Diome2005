@@ -18,7 +18,7 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 I'm a **Software Engineering** and **Data Science** Master's student at Alioune Diop University (UADB), Senegal.
 
@@ -92,7 +92,7 @@ I'm particularly interested in exploring how **Artificial Intelligence** and **D
 
 ---
 
-## 🎯 Areas of Interest
+## Areas of Interest
 
 | Artificial Intelligence &amp; Data Science | Cybersecurity | Software Engineering |
 | :--- | :--- | :--- |
@@ -103,7 +103,7 @@ I'm particularly interested in exploring how **Artificial Intelligence** and **D
 
 ---
 
-## 📚 Currently Learning
+## Currently Learning
 
 ```bash
 $ cat learning.txt
@@ -116,7 +116,7 @@ $ cat learning.txt
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 Selected projects will be showcased here as they are published, each with a clear description, the technical stack and the problem it addresses.
 
@@ -132,7 +132,7 @@ Short description of the problem and the approach taken.
 
 ---
 
-## 📈 GitHub Statistics
+## GitHub Statistics
 
 <p align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Diome2005&show_icons=true&hide_border=true&bg_color=0D1117&title_color=3B82F6&icon_color=3B82F6&text_color=9CA3AF&count_private=true" alt="GitHub statistics" />
@@ -145,7 +145,7 @@ Short description of the problem and the approach taken.
 
 ---
 
-## 🚀 Goals
+## Goals
 
 My goal is to combine software engineering, artificial intelligence and cybersecurity to develop innovative and secure solutions.
 
