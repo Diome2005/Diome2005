@@ -35,7 +35,7 @@ I'm particularly interested in exploring how **Artificial Intelligence** and **D
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 <table>
   <tr>
@@ -153,7 +153,7 @@ I'm always open to learning, sharing knowledge, collaborating on meaningful proj
 
 ---
 
-## 🤝 Let's Connect
+## Let's Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mame-cheikh-diome-980635327/">
