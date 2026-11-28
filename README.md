@@ -1,91 +1,136 @@
-<h1 align="left">Mame Cheikh Diome</h1>
 
-<p align="left">
-  <strong>Software Engineering &nbsp;|&nbsp; AI &amp; Data Science &nbsp;|&nbsp; Cybersecurity</strong><br>
-  Master's student in Software Engineering and Data Science &middot; Dakar, Senegal
+<h1 align="center">Hi, I'm Mame Cheikh Diome </h1>
+
+<h3 align="center">
+  Software Engineering | AI & Data Science | Cybersecurity
+</h3>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mame-cheikh-diome-980635327/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <img src="https://img.shields.io/badge/Location-Dakar%2C%20Senegal-green?style=flat-square" alt="Location"/>
 </p>
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-I am a Master 1 student in Software Engineering and Data Science at Université Alioune Diop de Bambey (UADB), Senegal. My earlier training in Systems, Networks and Telecommunications gives me a solid understanding of how software runs, communicates and gets attacked, and I bring that perspective to the applications I build.
+I'm a Software Engineering and Data Science Master's student
+at Alioune Diop University (UADB), Senegal.
 
-I enjoy backend development, clean architecture and data-driven problem solving, with a strong interest in offensive security. My long-term goal is to work at the intersection of artificial intelligence and cybersecurity: using machine learning to detect, analyse and anticipate threats, and understanding attacker techniques well enough to build more resilient systems.
+With an academic background in Systems, Networks and
+Telecommunications, I'm passionate about technology,
+software development and cybersecurity.
+
+I'm particularly interested in exploring how Artificial
+Intelligence and Data Science can contribute to building
+smarter and more secure digital solutions.
+
+- 🎓 Master's student in Software Engineering & Data Science.
+- 💻 Interested in software development and engineering.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 📊 Interested in Data Science and intelligent systems.
+- 🔐 Passionate about Cybersecurity and Red Team.
+- 🎯 Long-term goal: AI applied to Cybersecurity.
+- 🌍 Based in Dakar, Senegal.
 
 ---
 
-## Technical Skills
+## 🛠️ Technical Skills
 
-| Category | Technologies |
-| :--- | :--- |
-| **Programming Languages** | Python, Java, JavaScript, PHP |
-| **Frontend** | HTML5, CSS3, React |
-| **Backend** | Node.js, Laravel |
-| **Databases** | MySQL, MariaDB, PostgreSQL |
-| **Tools & Environment** | Git, GitHub, VS Code, Linux, Bash |
+### Programming Languages
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,js,php,html,css,react,nodejs,laravel&theme=dark" alt="Languages, frontend and backend technologies" />
-  <br>
-  <img src="https://skillicons.dev/icons?i=mysql,mariadb,postgres,git,github,vscode,linux,bash&theme=dark" alt="Databases and tools" />
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
+</p>
+
+### Frontend Development
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+</p>
+
+### Backend Development
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel"/>
+</p>
+
+### Databases
+
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+</p>
+
+### Tools & Development Environment
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+</p>
+
+### Systems, Networks & Cybersecurity
+
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Networking-0078D4?style=flat-square" alt="Networking"/>
+  <img src="https://img.shields.io/badge/Cybersecurity-222222?style=flat-square" alt="Cybersecurity"/>
 </p>
 
 ---
 
-## Areas of Interest
+## 🎯 Areas of Interest
 
-**Artificial Intelligence & Data Science**
-Machine learning, data analysis and data-driven decision making, with a focus on practical, applied use cases.
-
-**Cybersecurity**
-Ethical hacking, web penetration testing, red team operations, and systems and network security.
-
-**AI applied to Cybersecurity**
-Using machine learning for threat detection, anomaly analysis and security automation. This is the long-term direction of my career.
-
-**Software Engineering**
-Backend development, software architecture, and building maintainable and secure applications.
+- Artificial Intelligence & Machine Learning
+- Data Science & Data Analysis
+- AI applied to Cybersecurity
+- Ethical Hacking & Red Team Operations
+- Web Security & Penetration Testing
+- Software Engineering
+- Systems and Network Security
 
 ---
 
-## Currently Learning
+## 📚 Currently Learning
 
-- Machine learning and data science fundamentals as part of my Master's program
-- Software architecture and backend design patterns
-- Web application security and penetration testing methodology
-- Offensive security concepts and red team operations
-- Applying AI techniques to cybersecurity problems
-
----
-
-## Featured Projects
-
-Selected projects will be showcased here as they are published. Each one will include a clear description, the technical stack and the problems it addresses.
-
-<!--
-Project template. Copy, fill in and uncomment when ready.
-
-### Project Name
-Short description of the problem the project solves and the approach taken.
-
-- **Stack:** Python, PostgreSQL, ...
-- **Repository:** [Diome2005/project-name](https://github.com/Diome2005/project-name)
--->
+- Strengthening my Python programming skills.
+- Exploring Machine Learning and AI.
+- Improving my software engineering practices.
+- Deepening my Linux and networking knowledge.
+- Learning Web Pentesting and Red Team fundamentals.
 
 ---
 
-## GitHub Statistics
+## 🚀 Goals
 
-<p align="left">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Diome2005&show_icons=true&hide_border=true&bg_color=0D1117&title_color=3B82F6&icon_color=3B82F6&text_color=9CA3AF&count_private=true" alt="GitHub statistics for Diome2005" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diome2005&layout=compact&hide_border=true&bg_color=0D1117&title_color=3B82F6&text_color=9CA3AF" alt="Most used languages of Diome2005" />
+My goal is to combine software engineering,
+artificial intelligence and cybersecurity
+to develop innovative and secure solutions.
+
+I'm always open to learning, sharing knowledge,
+collaborating on meaningful projects and
+connecting with other technology enthusiasts.
+
+---
+
+## 🤝 Let's Connect
+
+<p>
+  <a href="https://www.linkedin.com/in/mame-cheikh-diome-980635327/">
+    <img src="https://img.shields.io/badge/LinkedIn-Mame%20Cheikh%20Diome-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
 </p>
 
----
-
-## Contact
-
-- **LinkedIn:** [Mame Cheikh Diome](https://www.linkedin.com/in/mame-cheikh-diome-980635327/)
-- **GitHub:** [Diome2005](https://github.com/Diome2005)
-- **Location:** Dakar, Senegal
+<p align="center">
+  <i>"Building knowledge, creating solutions, securing the future."</i>
+</p>
