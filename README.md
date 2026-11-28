@@ -140,7 +140,7 @@ Short description of the problem and the approach taken.
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Diome2005&bg_color=0D1117&color=9CA3AF&line=3B82F6&point=FFFFFF&area=true&area_color=3B82F6&hide_border=true&hide_title=true" alt="Contribution activity graph" />
+  <img src="https://streak-stats.demolab.com?user=Diome2005&theme=dark&hide_border=true&background=0D1117&ring=3B82F6&fire=3B82F6&currStreakNum=9CA3AF&sideNums=9CA3AF&currStreakLabel=3B82F6&sideLabels=3B82F6&dates=9CA3AF" alt="GitHub streak" />
 </p>
 
 ---
